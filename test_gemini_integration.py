@@ -83,7 +83,7 @@ def test_gemini_integration():
     print("\n" + "=" * 50)
     print("🎉 Gemini API integration test completed!")
     print("\nNote: The app is now using Google Gemini 2.5 Flash instead of OpenRouter")
-    print("API Key: REMOVED_KEY")
+    print("API key: set" if os.getenv("GEMINI_API_KEY") else "API key: missing")
 
 if __name__ == "__main__":
     test_gemini_integration()

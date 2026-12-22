@@ -249,7 +249,7 @@ if env_file.exists():
                 os.environ[key.strip()] = value.strip()
 
 # OpenRouter API configuration
-OPENROUTER_API_KEY = os.getenv('OPENROUTER_API_KEY', 'REMOVED_KEY')
+OPENROUTER_API_KEY = os.getenv('OPENROUTER_API_KEY', '')
 OPENROUTER_BASE_URL = "https://openrouter.ai/api/v1"
 
 if not OPENROUTER_API_KEY:

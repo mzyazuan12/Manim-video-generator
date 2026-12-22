@@ -23,3 +23,12 @@ dist-ssr
 *.sln
 *.sw?
 .env
+
+.env
+.env.local
+.venv/
+__pycache__/
+*.pyc
+node_modules/
+*.log
+.DS_Store
