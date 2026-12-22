@@ -14,7 +14,7 @@ docker compose up
 Or without the queue, on port 5001:
 
 ```sh
-pip install -r requirements.txt
+pip install -r requirements_video.txt
 python app.py
 ```
 
